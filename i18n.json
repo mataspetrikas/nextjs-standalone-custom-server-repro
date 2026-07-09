@@ -1,0 +1,7 @@
+{
+  "locales": ["en", "de", "es", "fr", "it", "nl", "pt", "tr", "es-es"],
+  "defaultLocale": "en",
+  "pages": {
+    "*": ["common"]
+  }
+}

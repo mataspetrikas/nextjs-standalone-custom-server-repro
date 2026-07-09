@@ -1,0 +1,18 @@
+{
+  "name": "nextjs-standalone-custom-server-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "next build --webpack",
+    "start:next-standalone": "node .next/standalone/server.js",
+    "start:custom": "node server.js",
+    "start:custom-dev": "node server-dev-match.js"
+  },
+  "dependencies": {
+    "next": "16.2.10",
+    "next-translate": "^3.2.0",
+    "next-translate-plugin": "^3.2.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  }
+}
